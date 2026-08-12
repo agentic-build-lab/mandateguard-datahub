@@ -56,7 +56,7 @@ export function Sidebar({
           </span>
         </div>
         <div className="profile">
-          <span className="avatar">LC</span>
+          <span className="avatar">EC</span>
           <span>
             Evan Carter
             <small>Platform engineer</small>
